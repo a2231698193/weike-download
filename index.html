@@ -130,7 +130,7 @@
           </svg>
         </div><h2>Windows</h2></div>
         <div class="meta">64 位 · 88 MB · 需要 Windows 10 及以上</div>
-        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.8-x64.exe?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799052817&Signature=9WNnOAAkNadl8J0U3ErH6ahHjNc%3D">下载 Windows 版</a>
+        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.8-x64.exe?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799053267&Signature=Ptb1aYjLUXD40UACR8%2BhJKwP5Wo%3D">下载 Windows 版</a>
       </div>
       <div class="card">
         <div class="top"><div class="os">
@@ -140,25 +140,28 @@
             <path d="M2 19.5h20"/>
           </svg>
         </div><h2>macOS</h2></div>
-        <div class="meta">Apple Silicon · 119 MB · 需要 macOS 12 及以上</div>
-        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.8-arm64.dmg?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799052817&Signature=v7oGkRnQAgxJAc2taDQhTQx23yc%3D">下载 macOS 版</a>
+        <div class="meta">Apple Silicon · 118 MB · 需要 macOS 12 及以上</div>
+        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.8-arm64.dmg?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799053267&Signature=p6YaFtZFizuvBFgS7oR6uOd%2BWBU%3D">下载 macOS 版</a>
       </div>
     </div>
 
     <section>
       <h3>本次更新</h3>
-      <div class="notes"><ul><li>发版流程合并为一条命令</li><li>服务器改为从对象存储读取版本清单</li><li>下载页与安装包同步发布</li></ul></div>
+      <div class="notes"><ul><li>macOS 安装包已做应用签名，不再提示「已损坏」</li><li>首次打开请右键 →「打开」（未公证，系统会提示未验证开发者）</li><li>发版流程合并为一条命令</li><li>服务器改为从对象存储读取版本清单</li></ul></div>
     </section>
 
     <section>
       <h3>安装说明</h3>
       <div class="steps">
-        <div class="step"><span class="num">1</span><div>下载安装包并运行。Windows 若提示「已保护你的电脑」，点 <b>更多信息 → 仍要运行</b>。</div></div>
+        <div class="step"><span class="num">1</span><div>下载并运行安装包。<br>
+          <b>Windows</b>：若提示「已保护你的电脑」，点 <b>更多信息 → 仍要运行</b>。<br>
+          <b>macOS</b>：首次打开请<b>右键点击应用图标 →「打开」</b>；若仍被拦截，到「系统设置 → 隐私与安全性」点「仍要打开」。</div></div>
         <div class="step"><span class="num">2</span><div>安装完成后打开客户端，用管理员分配的账号登录。</div></div>
         <div class="step"><span class="num">3</span><div>首次绑定微信号需要扫两次码：第一次「首次登录」过验证（手机显示为电脑端），第二次「普通扫码」正式登录（显示为 iPad）。</div></div>
         <div class="step"><span class="num">4</span><div>之后启动会自动登录，有新版本时左下角会出现更新提示。</div></div>
       </div>
       <div class="tip">
+        如果 macOS 提示「应用已损坏，无法打开」，说明你下载的是早期未签名版本，请重新下载最新安装包。<br>
         若登录后一直卡在「启动协议」，是杀毒软件拦截了协议程序。请把
         <code>%APPDATA%\wx-marketing-desktop</code>（Windows）或
         <code>~/Library/Application Support/wx-marketing-desktop</code>（macOS）加入白名单。
