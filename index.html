@@ -26,12 +26,11 @@
     filter:blur(10px);
   }
   .logo{
-    width:56px;height:56px;border-radius:16px;margin:0 auto 16px;
-    background:linear-gradient(135deg,var(--green),var(--green-d));
+    width:64px;height:64px;margin:0 auto 16px;
     display:flex;align-items:center;justify-content:center;
-    font-size:26px;font-weight:700;color:#fff;
-    box-shadow:0 10px 30px rgba(7,193,96,.4);
+    filter:drop-shadow(0 10px 24px rgba(7,193,96,.45));
   }
+  .logo svg{width:100%;height:100%;display:block}
   .hero h1{font-size:26px;letter-spacing:.5px;margin-bottom:8px}
   .hero p{color:rgba(234,245,239,.7);font-size:13px}
   .ver{
@@ -90,10 +89,32 @@
 </head>
 <body>
   <div class="hero">
-    <div class="logo">微</div>
+    <div class="logo">
+      <svg viewBox="0 0 1024 1024" aria-label="微客工作台">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#12C878"/>
+            <stop offset="0.55" stop-color="#079B58"/>
+            <stop offset="1" stop-color="#056B3E"/>
+          </linearGradient>
+        </defs>
+        <rect width="1024" height="1024" rx="228" fill="url(#lg)"/>
+        <g fill="#ffffff">
+          <circle cx="232" cy="336" r="52"/>
+          <circle cx="232" cy="512" r="52"/>
+          <circle cx="232" cy="688" r="52"/>
+          <path d="M284 336c92 0 126 58 186 120 22 22 38 36 58 44v24c-20 8-36 22-58 44-60 62-94 120-186 120"
+                fill="none" stroke="#ffffff" stroke-width="52" stroke-linecap="round"/>
+          <path d="M284 512h248" fill="none" stroke="#ffffff" stroke-width="52" stroke-linecap="round"/>
+          <rect x="520" y="486" width="140" height="52" rx="26"/>
+          <path d="M700 356h108c44 0 80 36 80 80v128c0 44-36 80-80 80H700c-44 0-80-36-80-80V436c0-44 36-80 80-80z"/>
+          <path d="M704 640l-12 76 96-76z"/>
+        </g>
+      </svg>
+    </div>
     <h1>微客工作台</h1>
     <p>桌面客户端 · 协议本地运行，业务数据在云端</p>
-    <div class="ver">最新版本 <b>v1.0.5</b> · 2026/12/5</div>
+    <div class="ver">最新版本 <b>v1.0.6</b> · 2026/12/5</div>
   </div>
 
   <div class="wrap">
@@ -101,18 +122,18 @@
       <div class="card">
         <div class="top"><div class="os">⊞</div><h2>Windows</h2></div>
         <div class="meta">64 位 · 88 MB · 需要 Windows 10 及以上</div>
-        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.5-x64.exe?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799047592&Signature=W%2BTS8o3gJTv04aysD07R9X945q8%3D">下载 Windows 版</a>
+        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.6-x64.exe?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799048637&Signature=ME8eOH9cTmfV65eIXLGdeY%2BTlQc%3D">下载 Windows 版</a>
       </div>
       <div class="card">
         <div class="top"><div class="os"></div><h2>macOS</h2></div>
-        <div class="meta">Apple Silicon · 117 MB · 需要 macOS 12 及以上</div>
-        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.5-arm64.dmg?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799047592&Signature=TIRg5gaink77OwUg4MT3nuHiU5w%3D">下载 macOS 版</a>
+        <div class="meta">Apple Silicon · 119 MB · 需要 macOS 12 及以上</div>
+        <a class="btn" href="https://weike-1.oss-cn-beijing.aliyuncs.com/updates/wx-desktop-1.0.6-arm64.dmg?OSSAccessKeyId=LTAI5tAaTLShkk29o9rPs2x1&Expires=1799048637&Signature=OJloy3e4rV396hgkWYuP2D9e5Lo%3D">下载 macOS 版</a>
       </div>
     </div>
 
     <section>
       <h3>本次更新</h3>
-      <div class="notes"><ul><li>1. 更新包改用对象存储直连，下载速度提升约 180 倍（0.5MB/s → 93MB/s）</li><li>2. 修复预签名链接导致安装包文件名异常的问题</li><li>3. 忽略更新后收起为左下角红点，随时可点开</li><li>4. 托盘提示显示「有新版本」</li><li>5. 群同步、登录判定、在线状态修复一并包含</li></ul></div>
+      <div class="notes"><ul><li>1. 全新应用图标（三号汇聚）</li><li>2. 更新提示改为左下角红点</li><li>3. 下载走对象存储，速度提升约 180 倍</li><li>4. 群同步、登录判定、在线状态修复</li></ul></div>
     </section>
 
     <section>
