@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>微客工作台 · 客户端下载</title>
+<meta name="description" content="微客工作台桌面客户端下载，支持 Windows 与 macOS。" />
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --green:#07C160; --green-d:#0a9f56; --ink:#0f2a20; --muted:#6b7b73;
+    --bg:#f6faf7; --card:#fff; --line:rgba(15,42,32,.08);
+  }
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .hero{
+    background:radial-gradient(120% 140% at 0% 0%,#0d3d2c 0%,#06281d 45%,#041c22 100%);
+    color:#eaf5ef; padding:56px 20px 68px; text-align:center; position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:''; position:absolute; left:50%; bottom:-120px; transform:translateX(-50%);
+    width:520px; height:240px; background:radial-gradient(closest-side,rgba(7,193,96,.35),transparent);
+    filter:blur(10px);
+  }
+  .logo{
+    width:56px;height:56px;border-radius:16px;margin:0 auto 16px;
+    background:linear-gradient(135deg,var(--green),var(--green-d));
+    display:flex;align-items:center;justify-content:center;
+    font-size:26px;font-weight:700;color:#fff;
+    box-shadow:0 10px 30px rgba(7,193,96,.4);
+  }
+  .hero h1{font-size:26px;letter-spacing:.5px;margin-bottom:8px}
+  .hero p{color:rgba(234,245,239,.7);font-size:13px}
+  .ver{
+    display:inline-flex;align-items:center;gap:8px;margin-top:18px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+    padding:6px 14px;border-radius:999px;font-size:12px;color:#cfe9dc;
+  }
+  .ver b{color:#7ef0b0;font-weight:600}
+
+  .wrap{max-width:860px;margin:-36px auto 0;padding:0 20px 60px;position:relative;z-index:2}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:680px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px;box-shadow:0 10px 30px rgba(15,42,32,.06);
+    display:flex;flex-direction:column;
+  }
+  .card .top{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+  .os{
+    width:38px;height:38px;border-radius:10px;flex:none;
+    display:flex;align-items:center;justify-content:center;font-size:18px;
+    background:#eef7f1;color:var(--green-d);
+  }
+  .card h2{font-size:16px;font-weight:600}
+  .meta{font-size:12px;color:var(--muted);margin-left:50px;margin-bottom:18px}
+  .btn{
+    margin-top:auto;display:block;text-align:center;text-decoration:none;
+    height:42px;line-height:42px;border-radius:10px;font-size:14px;font-weight:600;
+    background:linear-gradient(135deg,var(--green),var(--green-d));color:#fff;
+    box-shadow:0 6px 18px rgba(7,193,96,.28);transition:transform .1s,box-shadow .2s;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(7,193,96,.34)}
+  .btn.off{background:#e9efeb;color:#9aa8a0;box-shadow:none;pointer-events:none}
+
+  section{margin-top:34px}
+  h3{font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  h3::before{content:'';width:3px;height:14px;border-radius:2px;background:var(--green)}
+  .notes{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .notes li{font-size:13px;color:#3f5048;margin-left:18px;margin-bottom:6px}
+  .steps{display:grid;gap:10px}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    font-size:13px;color:#3f5048;display:flex;gap:12px;align-items:flex-start;
+  }
+  .num{
+    flex:none;width:22px;height:22px;border-radius:50%;background:#eef7f1;color:var(--green-d);
+    font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  }
+  code{background:#f1f5f2;padding:1px 6px;border-radius:4px;font-size:12px;color:#2c4a3c}
+  .tip{
+    margin-top:12px;background:#fff8e6;border:1px solid #ffe1a8;border-radius:12px;
+    padding:12px 16px;font-size:12.5px;color:#7a5b00;
+  }
+  footer{text-align:center;color:#9aa8a0;font-size:12px;padding:0 20px 40px}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="logo">微</div>
+    <h1>微客工作台</h1>
+    <p>桌面客户端 · 协议本地运行，业务数据在云端</p>
+    <div class="ver">最新版本 <b>v1.0.5</b> · 2026/12/5</div>
+  </div>
+
+  <div class="wrap">
+    <div class="cards">
+      <div class="card">
+        <div class="top"><div class="os">⊞</div><h2>Windows</h2></div>
+        <div class="meta">64 位 · 88 MB · 需要 Windows 10 及以上</div>
+        <a class="btn" href="http://115.191.22.19:8080/api/update/dl?platform=win32&arch=x64&t=1796454832057">下载 Windows 版</a>
+      </div>
+      <div class="card">
+        <div class="top"><div class="os"></div><h2>macOS</h2></div>
+        <div class="meta">Apple Silicon · 117 MB · 需要 macOS 12 及以上</div>
+        <a class="btn" href="http://115.191.22.19:8080/api/update/dl?platform=darwin&arch=arm64&t=1796454832057">下载 macOS 版</a>
+      </div>
+    </div>
+
+    <section>
+      <h3>本次更新</h3>
+      <div class="notes"><ul><li>1. 更新包改用对象存储直连，下载速度提升约 180 倍（0.5MB/s → 93MB/s）</li><li>2. 修复预签名链接导致安装包文件名异常的问题</li><li>3. 忽略更新后收起为左下角红点，随时可点开</li><li>4. 托盘提示显示「有新版本」</li><li>5. 群同步、登录判定、在线状态修复一并包含</li></ul></div>
+    </section>
+
+    <section>
+      <h3>安装说明</h3>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><div>下载安装包并运行。Windows 若提示「已保护你的电脑」，点 <b>更多信息 → 仍要运行</b>。</div></div>
+        <div class="step"><span class="num">2</span><div>安装完成后打开客户端，用管理员分配的账号登录。</div></div>
+        <div class="step"><span class="num">3</span><div>首次绑定微信号需要扫两次码：第一次「首次登录」过验证（手机显示为电脑端），第二次「普通扫码」正式登录（显示为 iPad）。</div></div>
+        <div class="step"><span class="num">4</span><div>之后启动会自动登录，有新版本时左下角会出现更新提示。</div></div>
+      </div>
+      <div class="tip">
+        若登录后一直卡在「启动协议」，是杀毒软件拦截了协议程序。请把
+        <code>%APPDATA%\wx-marketing-desktop</code>（Windows）或
+        <code>~/Library/Application Support/wx-marketing-desktop</code>（macOS）加入白名单。
+      </div>
+    </section>
+  </div>
+
+  <footer>微客工作台 · 客户端下载页</footer>
+</body>
+</html>
